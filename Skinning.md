@@ -1,6 +1,12 @@
 # Skinning
 
-In NUI, a skin is a collection of styles which are applied when rendering widgets. Styles have the following settings:
+## Summary
+
+_In NUI, a skin is a collection of styles which are applied when rendering widgets._
+
+## Skin Options
+
+The styles of a skin have the following settings:
 
 ### Background Options
 
@@ -40,7 +46,7 @@ In NUI, a skin is a collection of styles which are applied when rendering widget
 * **text-shadowed** - Whether the text should have a shadow (true/false).
 * **text-shadow-color** - The color of the text's shadow, if any.
 
-# Style Hierarchy
+## Style Hierarchy
 
 Skins define a hierarchy of styles, with more specific styles inheriting and overriding from the broader styles.
 
@@ -63,7 +69,7 @@ Base
         +-Mode
 ```
 
-# Skin Inheritance
+## Skin Inheritance
 
 One final feature of skins is they can inherit each other. So if you want to make a custom skin that is mostly like the default skin, you can do:
 
@@ -76,6 +82,6 @@ One final feature of skins is they can inherit each other. So if you want to mak
 }
 ```
 
-# Console Commands
+## Console Commands
 
 If you want to work on a skin while the game is running, you can use the `reloadSkin <uri>` command to reload it immediately. You will need to ensure the changed skin file has been deployed - in IntelliJ this means using "Make Project...". Any UI element using the skin will be immediately updated. Note that if you change a skin that is inherited by other skins, you will need to reload those skins as well before they will be updated.
