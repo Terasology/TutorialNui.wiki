@@ -60,4 +60,4 @@ Setting up the editor is a fairly easy process. There are three ways to do so:
   - _Delete_ - identical to _Delete_.
   - _Edit_ - edits the node; another alternative to pressing F2 when the node is selected or double-clicking it.
   - _Paste_ - identical to _Ctrl + V_.
-  
+- **Drag&dropping** a node allows you to make it a child of a different node; a small line will be drawn to indicate where the node will end up after the mouse is released. Note that a node cannot be made a child of one of its' own children - that would be paradoxical.
