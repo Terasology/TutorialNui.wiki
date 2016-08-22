@@ -1,8 +1,6 @@
 # Skinning
 
-## Summary
-
-_In NUI, a skin is a collection of styles which are applied when rendering widgets._
+In NUI, a skin is a collection of styles which are applied when rendering widgets.
 
 ## Skin Options
 
@@ -84,4 +82,6 @@ One final feature of skins is they can inherit each other. So if you want to mak
 
 ## Console Commands
 
-If you want to work on a skin while the game is running, you can use the `reloadSkin <uri>` command to reload it immediately. You will need to ensure the changed skin file has been deployed - in IntelliJ this means using "Make Project...". Any UI element using the skin will be immediately updated. Note that if you change a skin that is inherited by other skins, you will need to reload those skins as well before they will be updated.
+If you want to work on a skin while the game is running, you can use the `reloadSkin <uri>` command to reload it immediately. You will need to ensure the changed skin file has been deployed - in IntelliJ this means using "Make Project...". Any UI element using the skin will be immediately updated.
+
+Note that if you change a skin that is inherited by other skins, you will need to reload those skins as well before they will be updated.
