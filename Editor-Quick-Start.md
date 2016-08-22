@@ -45,7 +45,7 @@ Setting up the editor is a fairly easy process. There are three ways to do so:
 - _Ctrl + Z_ - reverts the editor to a state before the last change done in the tree view, also resetting the preview widget. An alternative to the Undo button.
 - _Ctrl + Y_ - reverts the effects of the last undo action. Identical to the Redo button.
 
-### Tree view controls
+#### Tree view controls
 - **Left-clicking** on a tree view node selects it. While it is selected:
   - _↑ & ↓_ - moves the item up or down the list of its parents' children.
   - _Ctrl + C_ - copies a selected node. (Not to be confused with copying the entire tree using the 'Copy' button.)
