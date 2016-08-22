@@ -20,7 +20,7 @@ Setting up the editor is a fairly easy process. There are three ways to do so:
 - **Screen selection dropdown** - a skin editor-only component to choose a screen to be shown in the preview area.
 - **Preview widget** - in the screen editor, this are contains the contents of the tree view converted to a JSON object, then to a `UIWidget` rendered by the NUI manager. In the skin editor, it (optionally) contains a specified screen with the skin that is being edited applied to it.
 - **Toolbar** - 
-  - **Save** - overrides the asset currently being edited with the contents of the editor, also reloading it in-game. Disabled if no changes are present or if the asset cannot be overriden (i.e. is located in the `engine` module which, being a [`ClasspathModule`](https://github.com/MovingBlocks/gestalt/wiki/Modules#classpathmodule), does not support filesystem operations).
+  - **Save** - overrides the asset currently being edited with the contents of the editor, also reloading it in-game. Disabled if no changes are present or if the asset cannot be overriden (i.e. is located in the `engine` module - since it is a [`ClasspathModule`](https://github.com/MovingBlocks/gestalt/wiki/Modules#classpathmodule) located in a JAR file, its' assets are not editable).
   - **Save As** - opens a file chooser dialog to save the edited asset as a `.ui` or `.skin` file. Disabled if no changes are present.
   - **Copy** - converts the contents of the tree view to a JSON object and copies it to the system clipboard. They can then be copied to an IDE or text editor.
   - **Paste** - attempts to convert the contents of the system clipboard to a JSON asset. If successful, resets the tree view and preview widget based on the asset.
