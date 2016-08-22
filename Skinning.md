@@ -84,4 +84,4 @@ One final feature of skins is they can inherit each other. So if you want to mak
 
 If you want to work on a skin while the game is running, you can use the `reloadSkin <uri>` command to reload it immediately. You will need to ensure the changed skin file has been deployed - in IntelliJ this means using "Make Project...". Any UI element using the skin will be immediately updated.
 
-Note that if you change a skin that is inherited by other skins, you will need to reload those skins as well before they will be updated.
+aNote that if you change a skin that is inherited by other skins, you will need to reload those skins as well before they will be updated.

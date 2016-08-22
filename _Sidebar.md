@@ -9,6 +9,4 @@
   - [[Context Menues|Context-Menues]]
 - NUI Editor
   - [[Overview|Editor-Overview]]
-  - [[Quick Start|Editor-Quick-Start]]
-  - [[Interface Guide|Editor-Interface]]
-  
+  - [[Quick Start|Editor-Quick-Start]]  
