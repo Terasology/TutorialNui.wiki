@@ -67,10 +67,12 @@ Base
 
 One final feature of skins is they can inherit each other. So if you want to make a custom skin that is mostly like the default skin, you can do:
 
-```json
+```javascript
 {
     "inherit" : "default",
-    ... // Any addition or changes.
+    "elements" : {
+        // Any additions or changes.
+    }
 }
 ```
 
