@@ -1,6 +1,6 @@
 - [[Home]]
 - NUI Framework
-  - [[Quick Start|Framework-Quick-Start]]
+  - [[Quick Start|Quick-Start]]
   - [[Basic Widgets|Basic-Widgets]]
   - [[Containers & Layouts|Containers-and-Layouts]]
   - [[Interaction & Databinding|Interaction-and-Databinding]]
