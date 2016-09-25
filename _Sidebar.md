@@ -2,10 +2,10 @@
 - NUI Framework
   - [[Quick Start|Framework-Quick-Start]]
   - [[Basic Widgets|Basic-Widgets]]
-  - [[Containers & Layouts|Containers-Layouts]]
-  - [[Interaction & Databinding|Interaction-Databinding]]
+  - [[Containers & Layouts|Containers-and-Layouts]]
+  - [[Interaction & Databinding|Interaction-and-Databinding]]
   - [[Skinning|Skinning]]
-  - [[Context Menu API|Context-Menu]]
+  - [[Context Menu API|Context-Menu-API]]
 - NUI Editor
   - [[Overview|Editor-Overview]]
   - [[Quick Start|Editor-Quick-Start]]
