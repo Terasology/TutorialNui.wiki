@@ -69,7 +69,7 @@ Base
 
 ## Skin Inheritance
 
-One final feature of skins is they can inherit each other. So if you want to make a custom skin that is mostly like the default skin, you can do:
+One final feature of skins is they can inherit each other. For instance, if you want to make a custom skin that is mostly like the default skin, you can do:
 
 ```javascript
 {
@@ -82,6 +82,6 @@ One final feature of skins is they can inherit each other. So if you want to mak
 
 ## Console Commands
 
-If you want to work on a skin while the game is running, you can use the `reloadSkin <uri>` command to reload it immediately. You will need to ensure the changed skin file has been deployed - in IntelliJ this means using "Make Project...". Any UI element using the skin will be immediately updated.
+If you want to work on a skin while the game is running, you can use the `reloadSkin <uri>` command to reload it immediately. You will need to ensure the changed skin file has been deployed - in IntelliJ this means using _"Make Project..."_. Any UI element using the skin will be immediately updated.
 
-aNote that if you change a skin that is inherited by other skins, you will need to reload those skins as well before they will be updated.
+Note that if you change a skin that is inherited by other skins, you will need to reload those skins as well before they will be updated.
