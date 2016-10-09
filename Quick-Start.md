@@ -219,6 +219,8 @@ public class EnvironmentInfoScreen extends CoreScreenLayer {
 }
 ```
 
-Launch the game again and take a look at the final interactive screen:
+Launch the game again and take a look at the final interactive screen. Congratulations, your first NUI-based screen is now complete!
 
 ![Quick Start Screen 3](Quick-Start-Screen-03.png)
+
+_The full code for this tutorial can be found at [EnvironmentInfoScreen.java](https://github.com/Terasology/TutorialNui/blob/master/src/main/java/org/terasology/tutorialnui/EnvironmentInfoScreen.java) and [environmentInfoScreen.ui](https://github.com/Terasology/TutorialNui/blob/master/assets/ui/environmentInfoScreen.ui)._
