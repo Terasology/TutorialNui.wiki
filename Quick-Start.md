@@ -93,11 +93,15 @@ Update the `UIBox` itself to contain another layout that will contain the three 
 
 ```json
 "type": "UIBox",
-"layoutInfo": { ... },
+"layoutInfo": {
+    "width": 300,
+    "height": 300,
+    "position-horizontal-center": {},
+    "position-vertical-center": {}
+},
 "content": {
     "type": "relativeLayout",
     "contents": []
-    ]
 }
 ```
 
