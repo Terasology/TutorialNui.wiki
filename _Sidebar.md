@@ -1,7 +1,7 @@
 - [[Home]]
 - NUI Framework
   - [[Quick Start|Quick-Start]]
-  - [[Basic Widgets|Basic-Widgets]]
+  - [[Core Widgets|Core-Widgets]]
   - [[Containers & Layouts|Containers-and-Layouts]]
   - [[Interaction & Databinding|Interaction-and-Databinding]]
   - [[Skinning|Skinning]]
