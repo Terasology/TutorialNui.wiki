@@ -6,6 +6,7 @@
   - [[Interaction & Databinding|Interaction-and-Databinding]]
   - [[Skinning|Skinning]]
   - [[Context Menu API|Context-Menu-API]]
+  - [[MigLayout]]
 - NUI Editor
   - [[Overview|Editor-Overview]]
   - [[Quick Start|Editor-Quick-Start]]
