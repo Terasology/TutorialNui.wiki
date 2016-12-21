@@ -39,7 +39,7 @@ public class EnvironmentInfoScreen extends CoreScreenLayer {
 
 ## 2. Display the screen
 
-Create a new game with the custom module enabled. Once in-game, open the console and type `showScreen environmentInfoScreen`. If the module has been set up correctly, you'll see a new element added to the in-game interface:
+Create a new game with the custom module enabled. Once in-game, open the console (hit `F1` for console) and type `showScreen environmentInfoScreen`. If the module has been set up correctly, you'll see a new element added to the in-game interface:
 
 ![Quick Start Screen 1](Quick-Start-Screen-01.png)
 
