@@ -5,12 +5,12 @@ The *Prefab Fields* heading refers to the JSON, .ui files and lists all the poss
 
 
 ###Box
-*UIBox*  
+`UIBox`  
 Displays a simple box that can contain another widget or layout
 
 **Prefab Fields**  
-*updateContent*: Should the content inside the box be updated as well  
-*content*: The widget or layout to render inside the box
+`updateContent`: Should the content inside the box be updated as well  
+`content`: The widget or layout to render inside the box
 
 **Example**  
 [[.ui File|Core-Widget-Source#Box]]  
@@ -19,17 +19,17 @@ Displays a simple box that can contain another widget or layout
 
 
 ###Button
-*UIButton*  
+`UIButton`  
 Displays a clickable button with custom text and/or image.
 
 **Listener**  
 Activates when the button is pressed.
 
 **Prefab Fields**  
-*image*: The image to display on the button  
-*text*: The text to display on the button  
-*clickSound*: The sound to play when the button is clicked  
-*clickVolume*: The volume at which to play the sound  
+`image`: The image to display on the button  
+`text`: The text to display on the button  
+`clickSound`: The sound to play when the button is clicked  
+`clickVolume`: The volume at which to play the sound  
 
 **Example**  
 [[.ui File|Core-Widget-Source#Button]]  
@@ -38,14 +38,14 @@ Activates when the button is pressed.
 
 
 ###Checkbox
-*UICheckbox*  
+`UICheckbox`  
 A checkbox that can be ticked or unticked.
 
 **Listener**
 Triggers when ticked or unticked.
 
 **Prefab Fields**  
-*enabled*: Controls if the checkbox should start out ticked or not  
+`enabled`: Controls if the checkbox should start out ticked or not  
 
 **Example**  
 [[.ui File|Core-Widget-Source#Checkbox]]  
