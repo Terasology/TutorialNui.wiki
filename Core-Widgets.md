@@ -5,12 +5,12 @@
 Displays a simple box that can contain another widget or layout
 
 **Prefab Fields**  
-`boolean` *updateContent*: 
+`boolean` *updateContent*:  
 `widget` *content*: The widget to render inside the box
 
 **Example**
 [[.ui File|Core-Widget-Source#Box]]
-!
+![[images/widgets/UIBox.png]]
 
 ###Button
 **
