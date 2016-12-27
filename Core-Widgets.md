@@ -159,57 +159,75 @@ A loading bar. It uses a tiled texture to display the load amount.
 
 
 ###Scrollbar
-**  
+*UIScrollbar*  
+A scrollbar that can be oriented horizontally or vertically.
 
 **Prefab Fields**  
-**:   
+*value*: The initial level of scrolling  
+*minimum*: The smallest value scrollable to  
+*range*: The maximum value scrollable to  
+*vertical*: A boolean setting the orientation of the bar  
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UIScrollbar.png]]
 
 
 
 ###Scrolling Text
-**  
+*UIScrollingText*  
+A widget that displays some text that scrolls upwards.
 
 **Prefab Fields**  
-**:   
+*text*: The text to display  
+*step*: The number of pixels to go up each frame  
+*lineSpacing*: The space between each line of text  
+*offsetBottom*: The offset from the bottom of the parent widget  
+*offsetTop*: The offset from the top of the parent widget  
+*autoReset*: Sets whether the widget should restart scrolling once finished.
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UIScrollingText.png]]
 
 
 
 ###Slider
-**  
+*UISlider*  
+A slider bar that can be set to any value in a range.
 
 **Prefab Fields**  
-**:   
+*increment*: The smallest increment a value can be changed by  
+*value*: The initial value of the slider  
+*precision*: The number of decimal points to display the value to  
+*range*: The largest value settable  
+*minimum*: The smallest value settable  
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UISlider.png]]
 
 
 
 ###Space
-**  
+*UISpace*  
+A spacer UI element designed to be used with some layouts
 
 **Prefab Fields**  
-**:   
+*size*: An array containing the horizontal and vertical size.  
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UISpace.png]]
 
 
 
 ###Text
-**  
+*UIText*  
 
 **Prefab Fields**  
-**:   
+*text*: The text to display  
+*multiline*: Should the content be displayed on multiple lines  
+*readOnly*: Allows the text to be editable when false.  
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UIText.png]]
 
 
 
