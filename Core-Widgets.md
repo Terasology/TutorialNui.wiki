@@ -1,0 +1,1 @@
+Current working draft can be found [here](https://github.com/jellysnake/TutorialNui/wiki/Core-Widgets)
