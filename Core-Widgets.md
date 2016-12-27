@@ -53,17 +53,17 @@ Triggers when ticked or unticked.
 
 
 ###Double Slider
-*UIDoubleSlider*  
+`UIDoubleSlider`  
 A slider bar with two sliders on it, allowing for two values to be set.  
 The left bar cannot higher than the right bar.
 
 **Prefab Fields**  
-*minimum*: The minimum value of the slider  
-*range*: The range of values available  
-*increment*: Minumum amount the slider bar can move by  
-*precision*: Number of decimal places to show precision to  
-*valueLeft*: Inital value of the left slider  
-*valueRight*: Inital value of the right slider  
+`minimum`: The minimum value of the slider  
+`range`: The range of values available  
+`increment`: Minumum amount the slider bar can move by  
+`precision`: Number of decimal places to show precision to  
+`valueLeft`: Inital value of the left slider  
+`valueRight`: Inital value of the right slider  
 
 **Example**  
 [[images/widgets/UIDoubleSlider.png]]
@@ -71,7 +71,7 @@ The left bar cannot higher than the right bar.
 
 
 ###Dropdown
-*UIDropdown*  
+`UIDropdown`  
 A simple dropdown screen with a list of options.  
 The selected option is displayed in the dropdown's box.  
 This version is not scrollable.
@@ -82,7 +82,7 @@ This version is not scrollable.
 
 
 ###Scrollable Dropdown
-*UIDropdownScrollable*  
+`UIDropdownScrollable`  
 A scrolllable version of [[Core-Widgets#Dropdown]]
 
 **Example**  
@@ -91,16 +91,16 @@ A scrolllable version of [[Core-Widgets#Dropdown]]
 
 
 ###Icon Bar
-*UIIconBar*  
+`UIIconBar`  
 A bar comprised of icons that can display a value.
 
 **Prefab Fields**  
-*halfIconMode*: The mode to use to display decimal values. Can be "SPLIT", "SHRINK" or "NONE"   
-*maxIcons*: The number of icons to use in total   
-*spacing*: The space between each icon   
-*value*: The current value of the bar   
-*maxValue*: The maximum value the bar can display   
-*icon*: The icon to use in the bar   
+`halfIconMode`: The mode to use to display decimal values. Can be "SPLIT", "SHRINK" or "NONE"   
+`maxIcons`: The number of icons to use in total   
+`spacing`: The space between each icon   
+`value`: The current value of the bar   
+`maxValue`: The maximum value the bar can display   
+`icon`: The icon to use in the bar   
 
 
 **Example**  
@@ -109,13 +109,13 @@ A bar comprised of icons that can display a value.
 
 
 ###Image
-*UIImage*  
+`UIImage`  
 Displays an image.  
 The image can be tinted set colours
 
 **Prefab Fields**  
-*image*: The image to display  
-*tint*: The tint to apply (if any). Can be any value from `Color`.
+`image`: The image to display  
+`tint`: The tint to apply (if any). Can be any value from `Color`.
 
 **Example**  
 [[images/widgets/UIImage.png]]
@@ -123,11 +123,11 @@ The image can be tinted set colours
 
 
 ###Label
-*UILabel*  
+`UILabel`  
 Displays some text in a label.
 
 **Prefab Fields**  
-*text*: The text to show.  
+`text`: The text to show.  
 
 **Example**  
 [[images/widgets/UILabel.png]]
@@ -135,7 +135,7 @@ Displays some text in a label.
 
 
 ###List
-*UIList*  
+`UIList`  
 Displays a vertical list of buttons.  
 Each element in the list can be selected. 
 
@@ -145,13 +145,13 @@ Each element in the list can be selected.
 
 
 ###Loading Bar
-*UILoadBar*  
+`UILoadBar`  
 A loading bar. It uses a tiled texture to display the load amount.
 
 **Prefab Fields**  
-*fillTexture*: The texture to tile across the bar.   
-*animate*: Controls whether the bar should be animated (Tiles scroll to the right)  
-*value*: The inital percentage loaded. Can be from 0 to 1.  
+`fillTexture`: The texture to tile across the bar.   
+`animate`: Controls whether the bar should be animated (Tiles scroll to the right)  
+`value`: The inital percentage loaded. Can be from 0 to 1.  
 
 **Example**  
 [[images/widgets/UILoadBar.png]]
@@ -159,14 +159,14 @@ A loading bar. It uses a tiled texture to display the load amount.
 
 
 ###Scrollbar
-*UIScrollbar*  
+`UIScrollbar`  
 A scrollbar that can be oriented horizontally or vertically.
 
 **Prefab Fields**  
-*value*: The initial level of scrolling  
-*minimum*: The smallest value scrollable to  
-*range*: The maximum value scrollable to  
-*vertical*: A boolean setting the orientation of the bar  
+`value`: The initial level of scrolling  
+`minimum`: The smallest value scrollable to  
+`range`: The maximum value scrollable to  
+`vertical`: A boolean setting the orientation of the bar  
 
 **Example**  
 [[images/widgets/UIScrollbar.png]]
@@ -174,16 +174,16 @@ A scrollbar that can be oriented horizontally or vertically.
 
 
 ###Scrolling Text
-*UIScrollingText*  
+`UIScrollingText`  
 A widget that displays some text that scrolls upwards.
 
 **Prefab Fields**  
-*text*: The text to display  
-*step*: The number of pixels to go up each frame  
-*lineSpacing*: The space between each line of text  
-*offsetBottom*: The offset from the bottom of the parent widget  
-*offsetTop*: The offset from the top of the parent widget  
-*autoReset*: Sets whether the widget should restart scrolling once finished.
+`text`: The text to display  
+`step`: The number of pixels to go up each frame  
+`lineSpacing`: The space between each line of text  
+`offsetBottom`: The offset from the bottom of the parent widget  
+`offsetTop`: The offset from the top of the parent widget  
+`autoReset`: Sets whether the widget should restart scrolling once finished.
 
 **Example**  
 [[images/widgets/UIScrollingText.png]]
@@ -191,15 +191,15 @@ A widget that displays some text that scrolls upwards.
 
 
 ###Slider
-*UISlider*  
+`UISlider`  
 A slider bar that can be set to any value in a range.
 
 **Prefab Fields**  
-*increment*: The smallest increment a value can be changed by  
-*value*: The initial value of the slider  
-*precision*: The number of decimal points to display the value to  
-*range*: The largest value settable  
-*minimum*: The smallest value settable  
+`increment`: The smallest increment a value can be changed by  
+`value`: The initial value of the slider  
+`precision`: The number of decimal points to display the value to  
+`range`: The largest value settable  
+`minimum`: The smallest value settable  
 
 **Example**  
 [[images/widgets/UISlider.png]]
@@ -207,11 +207,11 @@ A slider bar that can be set to any value in a range.
 
 
 ###Space
-*UISpace*  
+`UISpace`  
 A spacer UI element designed to be used with some layouts
 
 **Prefab Fields**  
-*size*: An array containing the horizontal and vertical size.  
+`size`: An array containing the horizontal and vertical size.  
 
 **Example**  
 [[images/widgets/UISpace.png]]
@@ -219,47 +219,12 @@ A spacer UI element designed to be used with some layouts
 
 
 ###Text
-*UIText*  
+`UIText`  
 
 **Prefab Fields**  
-*text*: The text to display  
-*multiline*: Should the content be displayed on multiple lines  
-*readOnly*: Allows the text to be editable when false.  
+`text`: The text to display  
+`multiline`: Should the content be displayed on multiple lines  
+`readOnly`: Allows the text to be editable when false.  
 
 **Example**  
 [[images/widgets/UIText.png]]
-
-
-
-###Text Entry
-**  
-
-**Prefab Fields**  
-**:   
-
-**Example**  
-[[images/widgets/.png]]
-
-
-
-###Tooltip
-**  
-
-**Prefab Fields**  
-**:   
-
-**Example**  
-[[images/widgets/.png]]
-
-
-
-###Tree View
-**  
-
-**Prefab Fields**  
-**:   
-
-**Example**
-[[images/widgets/.png]]
-
-
