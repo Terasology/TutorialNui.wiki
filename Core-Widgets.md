@@ -109,46 +109,52 @@ A bar comprised of icons that can display a value.
 
 
 ###Image
-**  
+*UIImage*  
+Displays an image.  
+The image can be tinted set colours
 
 **Prefab Fields**  
-**:   
+*image*: The image to display  
+*tint*: The tint to apply (if any). Can be any value from `Color`.
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UIImage.png]]
 
 
 
 ###Label
-**  
+*UILabel*  
+Displays some text in a label.
 
 **Prefab Fields**  
-**:   
+*text*: The text to show.  
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UILabel.png]]
 
 
 
 ###List
-**  
-
-**Prefab Fields**  
-**:   
+*UIList*  
+Displays a vertical list of buttons.  
+Each element in the list can be selected. 
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UIList.png]]
 
 
 
 ###Loading Bar
-**  
+*UILoadBar*  
+A loading bar. It uses a tiled texture to display the load amount.
 
 **Prefab Fields**  
-**:   
+*fillTexture*: The texture to tile across the bar.   
+*animate*: Controls whether the bar should be animated (Tiles scroll to the right)  
+*value*: The inital percentage loaded. Can be from 0 to 1.  
 
 **Example**  
-[[images/widgets/.png]]
+[[images/widgets/UILoadBar.png]]
 
 
 
