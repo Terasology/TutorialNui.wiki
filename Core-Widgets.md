@@ -3,6 +3,8 @@ The api for each widget is detailed in it's javadoc. More info [here](https://gi
 If a widget can have an interaction listener added, then the circumstances that will fire it are listed under the *Listener* heading.  
 The *Prefab Fields* heading refers to the JSON, .ui files and lists all the possible elements of each widget and a description of what it does.  
 
+The source for each example can be found in this repositories code.
+
 
 ###Box
 `UIBox`  
@@ -12,8 +14,7 @@ Displays a simple box that can contain another widget or layout
 `updateContent`: Should the content inside the box be updated as well  
 `content`: The widget or layout to render inside the box
 
-**Example**  
-[[.ui File|Core-Widget-Source#Box]]  
+**Example**   
 [[images/widgets/UIBox.png]]
 
 
@@ -31,8 +32,7 @@ Activates when the button is pressed.
 `clickSound`: The sound to play when the button is clicked  
 `clickVolume`: The volume at which to play the sound  
 
-**Example**  
-[[.ui File|Core-Widget-Source#Button]]  
+**Example**   
 [[images/widgets/UIButton.png]]
 
 
@@ -47,51 +47,66 @@ Triggers when ticked or unticked.
 **Prefab Fields**  
 `enabled`: Controls if the checkbox should start out ticked or not  
 
-**Example**  
-[[.ui File|Core-Widget-Source#Checkbox]]  
-[[images/widgets/.png]]
+**Example**   
+[[images/widgets/UICheckbox.png]]
 
 
 
 ###Double Slider
-**  
+*UIDoubleSlider*  
+A slider bar with two sliders on it, allowing for two values to be set.  
+The left bar cannot higher than the right bar.
 
 **Prefab Fields**  
-**:   
+*minimum*: The minimum value of the slider  
+*range*: The range of values available  
+*increment*: Minumum amount the slider bar can move by  
+*precision*: Number of decimal places to show precision to  
+*valueLeft*: Inital value of the left slider  
+*valueRight*: Inital value of the right slider  
 
 **Example**  
-[[.ui File|Core-Widget-Source#Double-Slider]]  
-[[images/widgets/.png]]
+[[images/widgets/UIDoubleSlider.png]]
+
+
 
 ###Dropdown
-**  
-
-**Prefab Fields**  
-**:   
+*UIDropdown*  
+A simple dropdown screen with a list of options.  
+The selected option is displayed in the dropdown's box.  
+This version is not scrollable.
 
 **Example**  
-[[.ui File|Core-Widget-Source#Dropdown]]  
-[[images/widgets/.png]]
+[[images/widgets/UIDropdown.png]]
+
+
 
 ###Scrollable Dropdown
-**  
-
-**Prefab Fields**  
-**:   
+*UIDropdownScrollable*  
+A scrolllable version of [[Core-Widgets#Dropdown]]
 
 **Example**  
-[[.ui File|Core-Widget-Source#Scrollable-Dropdown]]  
-[[images/widgets/.png]]
+[[images/widgets/UIDropdownScrollable.png]]
+
+
 
 ###Icon Bar
-**  
+*UIIconBar*  
+A bar comprised of icons that can display a value.
 
 **Prefab Fields**  
-**:   
+*halfIconMode*: The mode to use to display decimal values. Can be "SPLIT", "SHRINK" or "NONE"   
+*maxIcons*: The number of icons to use in total   
+*spacing*: The space between each icon   
+*value*: The current value of the bar   
+*maxValue*: The maximum value the bar can display   
+*icon*: The icon to use in the bar   
+
 
 **Example**  
-[[.ui File|Core-Widget-Source#Icon-Bar]]  
-[[images/widgets/.png]]
+[[images/widgets/UIIconBar.png]]
+
+
 
 ###Image
 **  
@@ -100,8 +115,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Image]]  
 [[images/widgets/.png]]
+
+
 
 ###Label
 **  
@@ -110,8 +126,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Label]]  
 [[images/widgets/.png]]
+
+
 
 ###List
 **  
@@ -120,8 +137,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#List]]  
 [[images/widgets/.png]]
+
+
 
 ###Loading Bar
 **  
@@ -130,8 +148,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Loading-Bar]]  
 [[images/widgets/.png]]
+
+
 
 ###Scrollbar
 **  
@@ -140,8 +159,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Scrollbar]]  
 [[images/widgets/.png]]
+
+
 
 ###Scrolling Text
 **  
@@ -150,8 +170,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Scrolling-Text]]  
 [[images/widgets/.png]]
+
+
 
 ###Slider
 **  
@@ -160,8 +181,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Slider]]  
 [[images/widgets/.png]]
+
+
 
 ###Space
 **  
@@ -170,8 +192,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Space]]  
 [[images/widgets/.png]]
+
+
 
 ###Text
 **  
@@ -180,8 +203,9 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Text]]  
 [[images/widgets/.png]]
+
+
 
 ###Text Entry
 **  
@@ -190,18 +214,20 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Text-Entry]]  
 [[images/widgets/.png]]
+
+
 
 ###Tooltip
 **  
 
 **Prefab Fields**  
-   
+**:   
 
 **Example**  
-[[.ui File|Core-Widget-Source#Tooltip]]  
 [[images/widgets/.png]]
+
+
 
 ###Tree View
 **  
@@ -210,5 +236,6 @@ Triggers when ticked or unticked.
 **:   
 
 **Example**
-[[.ui File|Core-Widget-Source#Tree-View]]  
 [[images/widgets/.png]]
+
+
