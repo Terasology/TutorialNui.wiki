@@ -1,7 +1,7 @@
 ##Widgets
 The api for each widget is detailed in it's javadoc. More info [here](https://github.com/MovingBlocks/Terasology/wiki/JavaDoc).  
 If a widget can have an interaction listener added, then the circumstances that will fire it are listed under the *Listener* heading.  
-The *Prefab Fields* heading refers to the JSON, .ui files and lists all the possible elements of each widget and a description of what it does.  
+Each table contains the json attributes settable via a .ui prefab.
 
 The source for each example can be found in this repositories code.
 
@@ -10,9 +10,10 @@ The source for each example can be found in this repositories code.
 `UIBox`  
 Displays a simple box that can contain another widget or layout
 
-**Prefab Fields**  
-`updateContent`: Should the content inside the box be updated as well  
-`content`: The widget or layout to render inside the box
+| Name | Description |
+| ---  |     ---     |
+| updateContent | Should the content inside the box be updated as well |
+| content | The widget or layout to render inside the box |
 
 **Example**   
 [[images/widgets/UIBox.png]]
@@ -26,11 +27,12 @@ Displays a clickable button with custom text and/or image.
 **Listener**  
 Activates when the button is pressed.
 
-**Prefab Fields**  
-`image`: The image to display on the button  
-`text`: The text to display on the button  
-`clickSound`: The sound to play when the button is clicked  
-`clickVolume`: The volume at which to play the sound  
+| Name | Description |
+| ---  |     ---     |
+| image | The image to display on the button |
+| text | The text to display on the button |
+| clickSound | The sound to play when the button is clicked |
+| clickVolume | The volume at which to play the sound |
 
 **Example**   
 [[images/widgets/UIButton.png]]
@@ -44,8 +46,9 @@ A checkbox that can be ticked or unticked.
 **Listener**
 Triggers when ticked or unticked.
 
-**Prefab Fields**  
-`enabled`: Controls if the checkbox should start out ticked or not  
+| Name | Description |
+| ---  |     ---     |
+| enabled | Controls if the checkbox should start out ticked or not |
 
 **Example**   
 [[images/widgets/UICheckbox.png]]
@@ -57,13 +60,14 @@ Triggers when ticked or unticked.
 A slider bar with two sliders on it, allowing for two values to be set.  
 The left bar cannot higher than the right bar.
 
-**Prefab Fields**  
-`minimum`: The minimum value of the slider  
-`range`: The range of values available  
-`increment`: Minumum amount the slider bar can move by  
-`precision`: Number of decimal places to show precision to  
-`valueLeft`: Inital value of the left slider  
-`valueRight`: Inital value of the right slider  
+| Name | Description |
+| ---  |     ---     |
+| minimum | The minimum value of the slider |
+| range | The range of values available |
+| increment | Minumum amount the slider bar can move by |
+| precision | Number of decimal places to show precision to |
+| valueLeft | Inital value of the left slider |
+| valueRight | Inital value of the right slider |
 
 **Example**  
 [[images/widgets/UIDoubleSlider.png]]
@@ -94,13 +98,14 @@ A scrolllable version of [[Core-Widgets#Dropdown]]
 `UIIconBar`  
 A bar comprised of icons that can display a value.
 
-**Prefab Fields**  
-`halfIconMode`: The mode to use to display decimal values. Can be "SPLIT", "SHRINK" or "NONE"   
-`maxIcons`: The number of icons to use in total   
-`spacing`: The space between each icon   
-`value`: The current value of the bar   
-`maxValue`: The maximum value the bar can display   
-`icon`: The icon to use in the bar   
+| Name | Description |
+| ---  |     ---     |
+| halfIconMode | The mode to use to display decimal values. Can be "SPLIT", "SHRINK" or "NONE"  |
+| maxIcons | The number of icons to use in total  |
+| spacing | The space between each icon  |
+| value | The current value of the bar  |
+| maxValue | The maximum value the bar can display  |
+| icon | The icon to use in the bar  |
 
 
 **Example**  
@@ -113,9 +118,10 @@ A bar comprised of icons that can display a value.
 Displays an image.  
 The image can be tinted set colours
 
-**Prefab Fields**  
-`image`: The image to display  
-`tint`: The tint to apply (if any). Can be any value from `Color`.
+| Name | Description |
+| ---  |     ---     |
+| image | The image to display |
+| tint | The tint to apply (if any). Can be any value from `Color`|
 
 **Example**  
 [[images/widgets/UIImage.png]]
@@ -126,8 +132,9 @@ The image can be tinted set colours
 `UILabel`  
 Displays some text in a label.
 
-**Prefab Fields**  
-`text`: The text to show.  
+| Name | Description |
+| ---  |     ---     |
+| text | The text to show. |
 
 **Example**  
 [[images/widgets/UILabel.png]]
@@ -148,10 +155,11 @@ Each element in the list can be selected.
 `UILoadBar`  
 A loading bar. It uses a tiled texture to display the load amount.
 
-**Prefab Fields**  
-`fillTexture`: The texture to tile across the bar.   
-`animate`: Controls whether the bar should be animated (Tiles scroll to the right)  
-`value`: The inital percentage loaded. Can be from 0 to 1.  
+| Name | Description |
+| ---  |     ---     |
+| fillTexture | The texture to tile across the bar.  |
+| animate | Controls whether the bar should be animated (Tiles scroll to the right) |
+| value | The inital percentage loaded. Can be from 0 to 1. |
 
 **Example**  
 [[images/widgets/UILoadBar.png]]
@@ -162,11 +170,12 @@ A loading bar. It uses a tiled texture to display the load amount.
 `UIScrollbar`  
 A scrollbar that can be oriented horizontally or vertically.
 
-**Prefab Fields**  
-`value`: The initial level of scrolling  
-`minimum`: The smallest value scrollable to  
-`range`: The maximum value scrollable to  
-`vertical`: A boolean setting the orientation of the bar  
+| Name | Description |
+| ---  |     ---     |
+| value | The initial level of scrolling |
+| minimum | The smallest value scrollable to |
+| range | The maximum value scrollable to |
+| vertical | A boolean setting the orientation of the bar |
 
 **Example**  
 [[images/widgets/UIScrollbar.png]]
@@ -177,13 +186,14 @@ A scrollbar that can be oriented horizontally or vertically.
 `UIScrollingText`  
 A widget that displays some text that scrolls upwards.
 
-**Prefab Fields**  
-`text`: The text to display  
-`step`: The number of pixels to go up each frame  
-`lineSpacing`: The space between each line of text  
-`offsetBottom`: The offset from the bottom of the parent widget  
-`offsetTop`: The offset from the top of the parent widget  
-`autoReset`: Sets whether the widget should restart scrolling once finished.
+| Name | Description |
+| ---  |     ---     |
+| text | The text to display |
+| step | The number of pixels to go up each frame |
+| lineSpacing | The space between each line of text |
+| offsetBottom | The offset from the bottom of the parent widget |
+| offsetTop | The offset from the top of the parent widget |
+| autoReset | Sets whether the widget should restart scrolling once finished|
 
 **Example**  
 [[images/widgets/UIScrollingText.png]]
@@ -194,12 +204,13 @@ A widget that displays some text that scrolls upwards.
 `UISlider`  
 A slider bar that can be set to any value in a range.
 
-**Prefab Fields**  
-`increment`: The smallest increment a value can be changed by  
-`value`: The initial value of the slider  
-`precision`: The number of decimal points to display the value to  
-`range`: The largest value settable  
-`minimum`: The smallest value settable  
+| Name | Description |
+| ---  |     ---     |
+| increment | The smallest increment a value can be changed by |
+| value | The initial value of the slider |
+| precision | The number of decimal points to display the value to |
+| range | The largest value settable |
+| minimum | The smallest value settable |
 
 **Example**  
 [[images/widgets/UISlider.png]]
@@ -210,8 +221,9 @@ A slider bar that can be set to any value in a range.
 `UISpace`  
 A spacer UI element designed to be used with some layouts
 
-**Prefab Fields**  
-`size`: An array containing the horizontal and vertical size.  
+| Name | Description |
+| ---  |     ---     |
+| size | An array containing the horizontal and vertical size. |
 
 **Example**  
 [[images/widgets/UISpace.png]]
@@ -221,10 +233,11 @@ A spacer UI element designed to be used with some layouts
 ###Text
 `UIText`  
 
-**Prefab Fields**  
-`text`: The text to display  
-`multiline`: Should the content be displayed on multiple lines  
-`readOnly`: Allows the text to be editable when false.  
+| Name | Description |
+| ---  |     ---     |
+| text | The text to display |
+| multiline | Should the content be displayed on multiple lines |
+| readOnly | Allows the text to be editable when false. |
 
 **Example**  
 [[images/widgets/UIText.png]]
