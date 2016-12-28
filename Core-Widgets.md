@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ##Widgets
 The api for each widget is detailed in it's javadoc. More info [here](https://github.com/MovingBlocks/Terasology/wiki/JavaDoc).  
 If a widget can have an interaction listener added, then the circumstances that will fire it are listed under the *Listener* heading.  
@@ -242,6 +241,3 @@ A spacer UI element designed to be used with some layouts
 
 **Example**  
 [[images/widgets/UIText.png]]
-=======
-Current working draft can be found [here](https://github.com/jellysnake/TutorialNui/wiki/Core-Widgets)
->>>>>>> c803912277f8501c5e868ed85fead8d0d00a3cf9
