@@ -12,8 +12,8 @@ Displays a simple box that can contain another widget or layout
 
 | Name | Description |
 | ---  |     ---     |
-| updateContent | Should the content inside the box be updated as well |
-| content | The widget or layout to render inside the box |
+| `updateContent` | Should the content inside the box be updated as well |
+| `content` | The widget or layout to render inside the box |
 
 **Example**   
 [[images/widgets/UIBox.png]]
@@ -29,10 +29,10 @@ Activates when the button is pressed.
 
 | Name | Description |
 | ---  |     ---     |
-| image | The image to display on the button |
-| text | The text to display on the button |
-| clickSound | The sound to play when the button is clicked |
-| clickVolume | The volume at which to play the sound |
+| `image` | The image to display on the button |
+| `text` | The text to display on the button |
+| `clickSound` | The sound to play when the button is clicked |
+| `clickVolume` | The volume at which to play the sound |
 
 **Example**   
 [[images/widgets/UIButton.png]]
@@ -48,7 +48,7 @@ Triggers when ticked or unticked.
 
 | Name | Description |
 | ---  |     ---     |
-| enabled | Controls if the checkbox should start out ticked or not |
+| `enabled` | Controls if the checkbox should start out ticked or not |
 
 **Example**   
 [[images/widgets/UICheckbox.png]]
@@ -62,12 +62,12 @@ The left bar cannot higher than the right bar.
 
 | Name | Description |
 | ---  |     ---     |
-| minimum | The minimum value of the slider |
-| range | The range of values available |
-| increment | Minumum amount the slider bar can move by |
-| precision | Number of decimal places to show precision to |
-| valueLeft | Inital value of the left slider |
-| valueRight | Inital value of the right slider |
+| `minimum` | The minimum value of the slider |
+| `range` | The range of values available |
+| `increment` | Minumum amount the slider bar can move by |
+| `precision` | Number of decimal places to show precision to |
+| `valueLeft` | Inital value of the left slider |
+| `valueRight` | Inital value of the right slider |
 
 **Example**  
 [[images/widgets/UIDoubleSlider.png]]
@@ -100,12 +100,12 @@ A bar comprised of icons that can display a value.
 
 | Name | Description |
 | ---  |     ---     |
-| halfIconMode | The mode to use to display decimal values. Can be "SPLIT", "SHRINK" or "NONE"  |
-| maxIcons | The number of icons to use in total  |
-| spacing | The space between each icon  |
-| value | The current value of the bar  |
-| maxValue | The maximum value the bar can display  |
-| icon | The icon to use in the bar  |
+| `halfIconMode` | The mode to use to display decimal values. Can be "SPLIT", "SHRINK" or "NONE"  |
+| `maxIcons` | The number of icons to use in total  |
+| `spacing` | The space between each icon  |
+| `value` | The current value of the bar  |
+| `maxValue` | The maximum value the bar can display  |
+| `icon` | The icon to use in the bar  |
 
 
 **Example**  
@@ -120,8 +120,8 @@ The image can be tinted set colours
 
 | Name | Description |
 | ---  |     ---     |
-| image | The image to display |
-| tint | The tint to apply (if any). Can be any value from `Color`|
+| `image` | The image to display |
+| `tint` | The tint to apply (if any). Can be any value from `Color`|
 
 **Example**  
 [[images/widgets/UIImage.png]]
@@ -134,7 +134,7 @@ Displays some text in a label.
 
 | Name | Description |
 | ---  |     ---     |
-| text | The text to show. |
+| `text` | The text to show. |
 
 **Example**  
 [[images/widgets/UILabel.png]]
@@ -157,9 +157,9 @@ A loading bar. It uses a tiled texture to display the load amount.
 
 | Name | Description |
 | ---  |     ---     |
-| fillTexture | The texture to tile across the bar.  |
-| animate | Controls whether the bar should be animated (Tiles scroll to the right) |
-| value | The inital percentage loaded. Can be from 0 to 1. |
+| `fillTexture` | The texture to tile across the bar.  |
+| `animate` | Controls whether the bar should be animated (Tiles scroll to the right) |
+| `value` | The inital percentage loaded. Can be from 0 to 1. |
 
 **Example**  
 [[images/widgets/UILoadBar.png]]
@@ -172,10 +172,10 @@ A scrollbar that can be oriented horizontally or vertically.
 
 | Name | Description |
 | ---  |     ---     |
-| value | The initial level of scrolling |
-| minimum | The smallest value scrollable to |
-| range | The maximum value scrollable to |
-| vertical | A boolean setting the orientation of the bar |
+| `value` | The initial level of scrolling |
+| `minimum` | The smallest value scrollable to |
+| `range` | The maximum value scrollable to |
+| `vertical` | A boolean setting the orientation of the bar |
 
 **Example**  
 [[images/widgets/UIScrollbar.png]]
@@ -188,12 +188,12 @@ A widget that displays some text that scrolls upwards.
 
 | Name | Description |
 | ---  |     ---     |
-| text | The text to display |
-| step | The number of pixels to go up each frame |
-| lineSpacing | The space between each line of text |
-| offsetBottom | The offset from the bottom of the parent widget |
-| offsetTop | The offset from the top of the parent widget |
-| autoReset | Sets whether the widget should restart scrolling once finished|
+| `text` | The text to display |
+| `step` | The number of pixels to go up each frame |
+| `lineSpacing` | The space between each line of text |
+| `offsetBottom` | The offset from the bottom of the parent widget |
+| `offsetTop` | The offset from the top of the parent widget |
+| `autoReset` | Sets whether the widget should restart scrolling once finished|
 
 **Example**  
 [[images/widgets/UIScrollingText.png]]
@@ -206,11 +206,11 @@ A slider bar that can be set to any value in a range.
 
 | Name | Description |
 | ---  |     ---     |
-| increment | The smallest increment a value can be changed by |
-| value | The initial value of the slider |
-| precision | The number of decimal points to display the value to |
-| range | The largest value settable |
-| minimum | The smallest value settable |
+| `increment` | The smallest increment a value can be changed by |
+| `value` | The initial value of the slider |
+| `precision` | The number of decimal points to display the value to |
+| `range` | The largest value settable |
+| `minimum` | The smallest value settable |
 
 **Example**  
 [[images/widgets/UISlider.png]]
@@ -223,7 +223,7 @@ A spacer UI element designed to be used with some layouts
 
 | Name | Description |
 | ---  |     ---     |
-| size | An array containing the horizontal and vertical size. |
+| `size` | An array containing the horizontal and vertical size. |
 
 **Example**  
 [[images/widgets/UISpace.png]]
@@ -235,9 +235,9 @@ A spacer UI element designed to be used with some layouts
 
 | Name | Description |
 | ---  |     ---     |
-| text | The text to display |
-| multiline | Should the content be displayed on multiple lines |
-| readOnly | Allows the text to be editable when false. |
+| `text` | The text to display |
+| `multiline` | Should the content be displayed on multiple lines |
+| `readOnly` | Allows the text to be editable when false. |
 
 **Example**  
 [[images/widgets/UIText.png]]
