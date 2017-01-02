@@ -18,8 +18,8 @@ Add the following starter code to the file:
 }
 ```
 
-- The root element of a `.ui` file is always a JSON object. It contains a reference to the type of the screen, its' base widget and several optional parameters such as the type of the skin to be used by the screen.
-- The second line sets the type of the screen to `EnvironmentInfoScreen`. When the screen is loaded, the NUI manager will attempt to find a class overriding `CoreScreenLayer` with the specified name in the currently loaded modules - if it exists, the screen will be initialised according to its' methods. Nte that the type of the screen does not have to have the same name as the asset file, though it's a commonly followed and recommended convention.
+- The root element of a `.ui` file is always a JSON object. It contains a reference to the type of the screen, its base widget and several optional parameters such as the type of the skin to be used by the screen.
+- The second line sets the type of the screen to `EnvironmentInfoScreen`. When the screen is loaded, the NUI manager will attempt to find a class overriding `CoreScreenLayer` with the specified name in the currently loaded modules - if it exists, the screen will be initialised according to its methods. Nte that the type of the screen does not have to have the same name as the asset file, though it's a commonly followed and recommended convention.
 - The third line describes a single base _widget_, or UI element. Generally this would be a _layout_ - a widget containing one or more widgets that are structured according to the type of the layout. However, a single widget is also a valid option.
 - The fourth line sets the `type` property of the base widget to `UILabel` - similarly to the screen, the widget will be rendered based on code from the `UILabel` class. The fifth sets it `text` property (a String) to "Environment Info" - this is a property specific to `UILabel`. In widgets, all properties that are marked with the `@LayoutConfig` annotation can be deserialized from the `.ui` file.
 
@@ -87,7 +87,7 @@ The layout will contain a single widget of type `UIBox`. This is a simple widget
 }
 ```
 
-Wrapping the `UIBox` in a `relativeLayout` allows us to customize its' size and position relative to other elements. This layout-specific information is stored in a `layoutInfo` object that can be used by any widget located within a layout.
+Wrapping the `UIBox` in a `relativeLayout` allows us to customize its size and position relative to other elements. This layout-specific information is stored in a `layoutInfo` object that can be used by any widget located within a layout.
 
 The `UIBox` itself will contain the three elements we've mentioned previously. Set the content of the `UIBox` to a `relativeLayout` to wrap these elements:
 
@@ -148,7 +148,7 @@ Finally, place the three objects within the layout:
 ]
 ```
 
-- The `id` field denotes the identifier for a widget. It can be used in the code-behind class to detect a widget and modify its' various properties, as well as in the `.ui` file itself when a widget reference is required.
+- The `id` field denotes the identifier for a widget. It can be used in the code-behind class to detect a widget and modify its various properties, as well as in the `.ui` file itself when a widget reference is required.
 - For the `UIText` widget, we've used the relativity constraints of `relativeLayout`, placing it at the bottom of the `UILabel` but on the top of the `UIButton`. An alternative approach would be to use `rowLayout` - a specialized layout class that would always place the elements it contains below each other, with a given horizontal spacing between them.
 
 Run `showScreen environmentInfoScreen` again to view the final interface:
