@@ -1,13 +1,12 @@
-##Widgets
-The api for each widget is detailed in it's javadoc. More info [here](https://github.com/MovingBlocks/Terasology/wiki/JavaDoc).  
-If a widget can have an interaction listener added, then the circumstances that will fire it are listed under the *Listener* heading.  
+## Widgets
+The api for each widget is detailed in it's javadoc. More info [here](https://github.com/MovingBlocks/Terasology/wiki/JavaDoc).
+If a widget can have an interaction listener added, then the circumstances that will fire it are listed under the *Listener* heading.
 Each table contains the json attributes settable via a .ui prefab.
 
 The source for each example can be found in this repositories code.
 
 
-###Box
-`UIBox`  
+### Box (`UIBox`)
 Displays a simple box that can contain another widget or layout
 
 | Name | Description |
@@ -15,16 +14,15 @@ Displays a simple box that can contain another widget or layout
 | `updateContent` | Should the content inside the box be updated as well |
 | `content` | The widget or layout to render inside the box |
 
-**Example**   
+**Example**
 [[images/widgets/UIBox.png]]
 
 
 
-###Button
-`UIButton`  
+### Button (`UIButton`)
 Displays a clickable button with custom text and/or image.
 
-**Listener**  
+**Listener**
 Activates when the button is pressed.
 
 | Name | Description |
@@ -34,13 +32,12 @@ Activates when the button is pressed.
 | `clickSound` | The sound to play when the button is clicked |
 | `clickVolume` | The volume at which to play the sound |
 
-**Example**   
+**Example**
 [[images/widgets/UIButton.png]]
 
 
 
-###Checkbox
-`UICheckbox`  
+### Checkbox (`UICheckbox`)
 A checkbox that can be ticked or unticked.
 
 **Listener**
@@ -50,14 +47,13 @@ Triggers when ticked or unticked.
 | ---  |     ---     |
 | `enabled` | Controls if the checkbox should start out ticked or not |
 
-**Example**   
+**Example**
 [[images/widgets/UICheckbox.png]]
 
 
 
-###Double Slider
-`UIDoubleSlider`  
-A slider bar with two sliders on it, allowing for two values to be set.  
+### Double Slider (`UIDoubleSlider`)
+A slider bar with two sliders on it, allowing for two values to be set.
 The left bar cannot higher than the right bar.
 
 | Name | Description |
@@ -69,33 +65,30 @@ The left bar cannot higher than the right bar.
 | `valueLeft` | Inital value of the left slider |
 | `valueRight` | Inital value of the right slider |
 
-**Example**  
+**Example**
 [[images/widgets/UIDoubleSlider.png]]
 
 
 
-###Dropdown
-`UIDropdown`  
-A simple dropdown screen with a list of options.  
-The selected option is displayed in the dropdown's box.  
+### Dropdown (`UIDropdown`)
+A simple dropdown screen with a list of options.
+The selected option is displayed in the dropdown's box.
 This version is not scrollable.
 
-**Example**  
+**Example**
 [[images/widgets/UIDropdown.png]]
 
 
 
-###Scrollable Dropdown
-`UIDropdownScrollable`  
+### Scrollable Dropdown (`UIDropdownScrollable`)
 A scrolllable version of [[Core-Widgets#Dropdown]]
 
-**Example**  
+**Example**
 [[images/widgets/UIDropdownScrollable.png]]
 
 
 
-###Icon Bar
-`UIIconBar`  
+### Icon Bar (`UIIconBar`)
 A bar comprised of icons that can display a value.
 
 | Name | Description |
@@ -108,51 +101,48 @@ A bar comprised of icons that can display a value.
 | `icon` | The icon to use in the bar  |
 
 
-**Example**  
+**Example**
 [[images/widgets/UIIconBar.png]]
 
 
 
-###Image
-`UIImage`  
-Displays an image.  
+### Image (`UIImage`)
+Displays an image.
 The image can be tinted set colours
 
 | Name | Description |
 | ---  |     ---     |
 | `image` | The image to display |
 | `tint` | The tint to apply (if any). Can be any value from `Color`|
+| `ignoreAspectRatio` | Whether to stretch the image non-uniformly. This is equivalent to creating a new skin with the scale mode set to `stretch`. The default value is false |
 
-**Example**  
+**Example**
 [[images/widgets/UIImage.png]]
 
 
 
-###Label
-`UILabel`  
+### Label (`UILabel`)
 Displays some text in a label.
 
 | Name | Description |
 | ---  |     ---     |
 | `text` | The text to show. |
 
-**Example**  
+**Example**
 [[images/widgets/UILabel.png]]
 
 
 
-###List
-`UIList`  
-Displays a vertical list of buttons.  
-Each element in the list can be selected. 
+### List (`UIList`)
+Displays a vertical list of buttons.
+Each element in the list can be selected.
 
-**Example**  
+**Example**
 [[images/widgets/UIList.png]]
 
 
 
-###Loading Bar
-`UILoadBar`  
+### Loading Bar (`UILoadBar`)
 A loading bar. It uses a tiled texture to display the load amount.
 
 | Name | Description |
@@ -161,13 +151,12 @@ A loading bar. It uses a tiled texture to display the load amount.
 | `animate` | Controls whether the bar should be animated (Tiles scroll to the right) |
 | `value` | The inital percentage loaded. Can be from 0 to 1. |
 
-**Example**  
+**Example**
 [[images/widgets/UILoadBar.png]]
 
 
 
-###Scrollbar
-`UIScrollbar`  
+### Scrollbar (`UIScrollbar`)
 A scrollbar that can be oriented horizontally or vertically.
 
 | Name | Description |
@@ -177,13 +166,12 @@ A scrollbar that can be oriented horizontally or vertically.
 | `range` | The maximum value scrollable to |
 | `vertical` | A boolean setting the orientation of the bar |
 
-**Example**  
+**Example**
 [[images/widgets/UIScrollbar.png]]
 
 
 
-###Scrolling Text
-`UIScrollingText`  
+### Scrolling Text (`UIScrollingText`)
 A widget that displays some text that scrolls upwards.
 
 | Name | Description |
@@ -195,13 +183,12 @@ A widget that displays some text that scrolls upwards.
 | `offsetTop` | The offset from the top of the parent widget |
 | `autoReset` | Sets whether the widget should restart scrolling once finished|
 
-**Example**  
+**Example**
 [[images/widgets/UIScrollingText.png]]
 
 
 
-###Slider
-`UISlider`  
+### Slider (`UISlider`)
 A slider bar that can be set to any value in a range.
 
 | Name | Description |
@@ -212,26 +199,24 @@ A slider bar that can be set to any value in a range.
 | `range` | The largest value settable |
 | `minimum` | The smallest value settable |
 
-**Example**  
+**Example**
 [[images/widgets/UISlider.png]]
 
 
 
-###Space
-`UISpace`  
+### Space (`UISpace`)
 A spacer UI element designed to be used with some layouts
 
 | Name | Description |
 | ---  |     ---     |
 | `size` | An array containing the horizontal and vertical size. |
 
-**Example**  
+**Example**
 [[images/widgets/UISpace.png]]
 
 
 
-###Text
-`UIText`  
+### Text (`UIText`)
 
 | Name | Description |
 | ---  |     ---     |
@@ -239,5 +224,5 @@ A spacer UI element designed to be used with some layouts
 | `multiline` | Should the content be displayed on multiple lines |
 | `readOnly` | Allows the text to be editable when false. |
 
-**Example**  
+**Example**
 [[images/widgets/UIText.png]]
