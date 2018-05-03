@@ -1,6 +1,7 @@
 ## Containers and Layouts
 {talk about what containers and layouts are, and how to use them}
 {talk about layout info}
+{note that layout info hints always apply to the layout which is the parent of the content which is the parent of this widget.
 
 ### LayoutInfo
 
