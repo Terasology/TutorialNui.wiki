@@ -18,7 +18,7 @@ A layout that can be larger in size than the visible display area (viewport).  T
 | `preferredHeight` | Preferred height of the total area. |
 | `stickToBottom` | true if {unknown}.  Default is false. |
 
-No layout hints are available for ScrollableArea.
+No layout hint properties are available for ScrollableArea.
 
 **Example**
 [[images/layouts/ScrollableArea.png]]
