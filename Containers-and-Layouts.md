@@ -1,5 +1,9 @@
 ## Containers and Layouts
 {talk about what containers and layouts are, and how to use them}
+{talk about layout info}
+
+### LayoutInfo
+
 
 
 ### Scrollable Area (`ScrollableArea`)
@@ -14,6 +18,8 @@ A layout that can be larger in size than the visible display area (viewport).  T
 | `preferredHeight` | Preferred height of the total area. |
 | `stickToBottom` | true if {unknown}.  Default is false. |
 
+No layout hints are available for ScrollableArea.
+
 **Example**
 [[images/layouts/ScrollableArea.png]]
 
@@ -24,6 +30,7 @@ A layout that can be larger in size than the visible display area (viewport).  T
 
 ### By-Row (`RowLayout`)
 {placeholder}
+{also info about RowLayoutHint}
 
 ### By-Column (`ColumnLayout`)
 {placeholder}
@@ -37,11 +44,12 @@ A layout that can be larger in size than the visible display area (viewport).  T
 ### Multi-Row (`MultiRowLayout`)
 {placeholder}
 
-### Property (`PropertyLayout`)
-{placeholder}
-
 ### Zoomable (`ZoomableLayout`)
 {placeholder}
 
 ### MiG Layout (`MigLayout`)
 See [[MigLayout]]
+
+### Property (`PropertyLayout`)
+{placeholder}
+{a special kind of [[MigLayout]]}
