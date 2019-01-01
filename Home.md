@@ -17,7 +17,7 @@ To allow flexibility in rendering implementation, all of NUI's rendering is driv
 A hierarchical skin definition, similar to Cascading Style Sheets (CSS), is used to define the style for each displayed element. The Canvas automatically applies many of these settings, such as drawing the background and applying any margin. This provides a number of benefits:
 * Skins can be updated or switched at runtime, instantly changing the appearance of the UI elements that use them
 * Widgets themselves can concentrate on how they behave and what they draw - not how it appears. Common appearance options like fonts, colors, backgrounds and margins are handled automatically by the Canvas.
-* Reduces the configuration needed per widget. Rather than having to apply a font, background, text alignment, and text color for ever label in a table you can define a style family with those settings in a skin once, and then configure all those labels to use that family.
+* Reduces the configuration needed per widget. Rather than having to apply a font, background, text alignment, and text color for every label in a table you can define a style family with those settings in a skin once, and then configure all those labels to use that family.
 
 ### Databinding
 
