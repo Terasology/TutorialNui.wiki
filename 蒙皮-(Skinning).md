@@ -8,7 +8,7 @@ You can find example at Inventory/assets/skins/inventoryDefault.skin
 
 ### 背景选项
 
-* **background** - 在一个Widget后渲染的材质.
+* **background** - 在一个Widget后面渲染的材质.
 * **background-border** - 背景的边界, 这个边界是不受缩放影响的
 
 ```json
