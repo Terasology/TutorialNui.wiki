@@ -128,5 +128,5 @@ Base
 
 ___
 
-_Tutorial adapted from [this forum post](http://forum.terasology.org/threads/nui.869/page-2#post-9655) created by [Immortius](https://github.com/Immortius)._
-_Translated by [MeguminLYQ](https://github.com/MeguminLYQ)
+_Tutorial adapted from [this forum post](http://forum.terasology.org/threads/nui.869/page-2#post-9655) created by [Immortius](https://github.com/Immortius)._  
+_Translated by [MeguminLYQ](https://github.com/MeguminLYQ)._
