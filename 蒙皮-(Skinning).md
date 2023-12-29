@@ -1,5 +1,3 @@
-# 蒙皮 (Skinning)
-
 在NUI中, 一个皮肤是在渲染Widget时候的样式集合
 
 You can find example at Inventory/assets/skins/inventoryDefault.skin
